@@ -14,9 +14,9 @@ of a documentation page.
 julia --project=. examples/01_matrix_workflow.jl
 ```
 
-This script simulates a common-adoption panel, estimates MSC from the panel
-matrix, prints the ATT, reports treated-unit effects, and summarizes the
-pre-treatment fit.
+Suppose all the treated units start at the same time. How closely can we fit each of them
+before treatment? We simulate a panel, fit MSC to the matrix and print the answer along with
+the ATT and the estimates for the individual treated units.
 
 Source:
 [`examples/01_matrix_workflow.jl`](https://github.com/xiangao/MSC.jl/blob/main/examples/01_matrix_workflow.jl)

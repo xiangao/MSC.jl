@@ -518,7 +518,7 @@ end
 """
     att(fit, Xpost, Ytreated_post)
 
-Estimate ATT from a fitted MSC model and post-treatment outcomes.
+Given the MSC fit we use the outcomes after treatment to estimate the ATT.
 """
 function att(fit::MSCFit, Xpost::AbstractMatrix{<:Real}, Ytreated_post::AbstractMatrix{<:Real})
     y0 = predict_counterfactual(fit, Xpost)
@@ -551,8 +551,8 @@ unit_effects(est::MSCEstimate) = vec(mean(effect_matrix(est); dims=1))
 """
     weights_table(fit; units=nothing, treated_units=nothing)
 
-Return the estimated weight matrix as a DataFrame with one row per nonzero
-control-treated pair.
+Which controls did we use for a given treated unit? In the DataFrame of weights we have one
+row for each pair with a nonzero weight.
 """
 function weights_table(fit::MSCFit; units=nothing, treated_units=nothing, atol::Real=0.0)
     θ = fit.theta

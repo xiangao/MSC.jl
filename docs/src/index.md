@@ -23,8 +23,8 @@ The package includes:
   county-unemployment application from Shen, Song, and Abadie.
 - Use [Examples](examples.md) for runnable scripts.
 
-The paper application script uses the local BLS data file and prints the
-replication comparison directly:
+I put the BLS file on my machine. When I run the script for the application I get the
+comparison with the paper right away.
 
 ```text
 control counties       MSC.jl 438     paper 438

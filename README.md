@@ -54,8 +54,8 @@ effect_curve(est)
 
 ## Paper Application
 
-The repository includes a runnable version of the county-unemployment
-application from Shen, Song, and Abadie:
+We can repeat the county unemployment calculation of Shen, Song, and Abadie. Here is how I
+run it.
 
 ```bash
 julia --project=. examples/03_covid_sah_orders.jl
@@ -72,9 +72,9 @@ pre-treatment months                    147            147
 April 2020 ATT, pp                   4.9552           5.06
 ```
 
-The sample counts match the paper. The ATT is an application replication using
-the current BLS flat-file vintage and the script's solver settings, not a frozen
-bit-for-bit reproduction of the paper's private run.
+I get the same sample counts as in the paper. For the ATT I used the current BLS files and
+the solver settings in the script. I wouldn’t expect to get all the decimals of the authors’
+private calculation.
 
 ## Development
 

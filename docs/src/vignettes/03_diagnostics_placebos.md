@@ -4,8 +4,8 @@
 CurrentModule = MSC
 ```
 
-MSC is useful only when the controls can reconstruct treated-unit pre-treatment
-paths. Start with pre-fit diagnostics.
+Could we have predicted the outcome for a treated unit before treatment using the controls?
+If we couldn’t I wouldn’t put much weight on the MSC estimate. Let’s check the fit first.
 
 ```@example diagnostics
 using MSC

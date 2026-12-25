@@ -105,16 +105,13 @@ Sample counts match the paper. The ATT is an application replication
 using the current BLS flat-file vintage and the script's solver settings.
 ```
 
-The important distinction is that MSC.jl currently replicates the application
-workflow and the reported sample counts. The numerical ATT is close under the
-default bounded run, but it is not a frozen exact reproduction of the published
-number because the paper does not provide a replication archive with the exact
-BLS vintage, county inclusion file, and optimizer/tuning settings.
+We have the same sample counts as Shen, Song, and Abadie. With the default bounds in MSC.jl
+I get an ATT close to theirs. Why don’t I get exactly the same number? I don’t have a
+replication archive specifying which vintage of the BLS data they used, the file of counties
+they included or the settings they used to tune and run the optimizer.
 
 ## Interpreting Differences
 
-If exact equality with 5.06 is the goal, the next step is not more prose in the
-vignette. It is to pin the original paper's replication archive or tune the
-optimizer against an explicitly stated target. Without that archive, this
-example should be read as a transparent application replication: same design,
-same sample size, public BLS data, and an openly reported estimate.
+To reproduce 5.06 exactly I would first want that archive. We could also tune the optimizer
+to match 5.06 but we would have to say we used 5.06 as the target. Here we use the same
+design and sample size and report what we get with the public BLS data.
